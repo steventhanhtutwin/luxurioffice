@@ -27,6 +27,7 @@ function createPurchasingRouter({pool,scope='purchasing',base='/purchasing',pdfR
  router.get('/purchased',purchasingOnly,run((req,res)=>{req.purchasedPage=true;return list(req,res,'po');}));
  router.get('/',(req,res)=>res.redirect(base+'/pr'));
  router.post('/grn/po/:id/remaining',purchasingOnly,express.urlencoded({extended:false,limit:'8kb'}),run(async(req,res)=>{try{const token=await require('./receiving-grn-plans').create(pool,req.purchaseActor.id,req.params.id,req.body);res.json({ok:true,token});}catch(e){if(e.code)console.error('Remaining GRN:',e.code);res.status(e.status||(e.code?503:400)).json({error:e.code?'GRN setup is unavailable. Check the remaining-GRN migration.':e.message});}}));
+ router.get('/grn/photos/:token',purchasingOnly,run(async(req,res)=>{const photos=require('./receiving-qc-photos');photos.send(res,await photos.read(pool,req.params.token));}));
  router.get('/grn/po/:id',purchasingOnly,run(async(req,res)=>render(req,res,'grn-receipts',{receiptData:await require('./purchasing-goods-received').receiptPage(pool,req.params.id,req.query.receipt,req.query.delivery)})));
  router.get('/grn/overview/:id',purchasingOnly,run(async(req,res)=>res.json({...await require('./purchasing-goods-received').detail(pool,req.params.id),canOpenReceiving:require('./application-access').accessFor(req.purchaseActor).includes('inventory')})));
  router.get('/grn',run(async(req,res,next)=>{if(!buy)return next();return render(req,res,'grn',{goodsOverview:await require('./purchasing-goods-received').list(pool,req.query)});}));
