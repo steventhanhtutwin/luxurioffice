@@ -47,3 +47,5 @@
 .purchase-app label>.pu-field-title{display:block}.purchase-app .pu-field-title>.pu-red{display:inline}.pu-quote-fields>label:last-child{grid-column:1/-1}
 
 .pu-progress{grid-template-columns:repeat(7,minmax(0,1fr))}@media(max-width:1400px){.pu-progress{grid-template-columns:repeat(4,minmax(0,1fr))}}@media(max-width:1050px){.pu-progress{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:650px){.pu-progress{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.pu-purchase-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.pu-purchase-actions form,.po-action-bar .pu-purchase-step{margin:0}.purchase-app .pu-purchase-actions button,.pu-purchase-actions .pu-button,.purchase-app .po-action-bar .pu-purchase-step button{margin:0;width:auto;white-space:nowrap;padding:11px 16px;border-radius:9px;font-size:12px}.pu-purchase-actions .pu-button.outline{background:white;border:1px solid #ccd9d3;color:#3c594f}
