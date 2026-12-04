@@ -1,4 +1,5 @@
 module.exports = [
+  {id:'online-sales',title:'Online Sales',subtitle:'အွန်လိုင်း အော်ဒါ စီမံရန်',description:'Customer orders',menus:['Orders'],icon:'<path d="M7 5h12v18H5V5h2M9 3h6v4H9zM9 12h6M9 16h6M9 20h4"/>'},
   {
     "id": "inventory",
     "title": "Inventory",

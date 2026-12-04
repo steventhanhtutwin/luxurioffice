@@ -131,6 +131,9 @@ async function start() {
  // INNOCREATION PURCHASING ROUTES
  app.use('/purchasing',require('./purchasing-routes').createPurchasingRouter({pool:require('./db')}));
  app.get('/modules/purchasing',(req,res)=>res.redirect('/purchasing/pr'));
+ // INNOCREATION ONLINE SALES ROUTES
+ app.use('/online-sales',require('./online-sales-routes').createOnlineSalesRouter({pool}));
+ app.get('/modules/online-sales',(req,res)=>res.redirect('/online-sales/orders'));
  app.use('/inventory', inventory.router);
     app.get('/modules/:id', (req, res) => {
         if (!req.session.user) return res.redirect('/login');

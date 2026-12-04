@@ -25,7 +25,7 @@ test('Application access validates one/multiple/all/none, and explicit admin den
 test('Non-admin with Settings access can manage user permissions, categories, departments and reset passwords',async()=>{
  const f=fixture(),s=createSettingsService(f.pool);const body={username:'new',display_name:'New Staff',position:'Officer',role:'staff',password:'abcde',confirm_password:'abcde',application_access_present:'1',application_access:['packaging','purchasing']};
  const id=await s.createUser(2,body);assert.deepEqual(accessFor(f.users.find(u=>u.id===id)),['packaging','purchasing']);
- await s.updateUser(2,id,{...body,application_access:applications.map(a=>a.id)});assert.equal(accessFor(f.users.find(u=>u.id===id)).length,5);
+ await s.updateUser(2,id,{...body,application_access:applications.map(a=>a.id)});assert.deepEqual(accessFor(f.users.find(u=>u.id===id)),['online-sales','inventory','packaging','production','purchasing','settings']);
  await s.updateUser(2,id,{...body,application_access:undefined});assert.deepEqual(accessFor(f.users.find(u=>u.id===id)),[]);
  await s.resetPassword(2,id);assert(f.users.find(u=>u.id===id).password_hash);
  await require('./inventory-settings').createInventorySettingsService(f.pool).createCategory(2,{name:'Usage'});
