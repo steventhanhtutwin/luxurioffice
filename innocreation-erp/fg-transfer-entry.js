@@ -1,0 +1,5 @@
+'use strict';
+const {businessNow}=require('./raw-oil-datetime');
+const transferReference=(day,id)=>'TRF-'+day.slice(0,7).replace('-','')+'-'+String(id).padStart(6,'0');
+async function availability(pool,locationId,code){if(!/^[1-9]\d{0,9}$/.test(String(locationId))||typeof code!=='string'||!code.trim()||code.length>100)throw Object.assign(new Error('Select a source warehouse and item.'),{status:400});const [rows]=await pool.execute("SELECT i.code,w.name warehouse,b.opening_qty,CASE WHEN b.opening_qty IS NULL THEN NULL ELSE b.opening_qty+COALESCE((SELECT SUM(CASE WHEN l.direction='IN' THEN l.qty ELSE -CAST(l.qty AS SIGNED) END) FROM fg_ledger l WHERE l.item_id=i.id AND l.location_id=w.id),0) END available FROM fg_items i CROSS JOIN fg_locations w LEFT JOIN fg_balances b ON b.item_id=i.id AND b.location_id=w.id WHERE i.code=? AND w.id=?",[code.trim(),locationId]);if(!rows[0])throw Object.assign(new Error('Warehouse or item not found.'),{status:404});return {code:rows[0].code,warehouse:rows[0].warehouse,available:rows[0].available==null?null:String(rows[0].available),unit:'pcs'};}
+module.exports={transferReference,availability,today:()=>businessNow().day};
