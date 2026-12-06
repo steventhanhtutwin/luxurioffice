@@ -5,3 +5,8 @@
 #inventory-sidebar .inventory-menu-label>span:last-child,#inventory-sidebar nav>a>span:not(.inventory-menu-icon){font-family:inherit;font-size:inherit;font-weight:inherit;line-height:inherit}
 #inventory-sidebar .nav-submenus a{font-family:Arial,'Myanmar Text','Noto Sans Myanmar',sans-serif;font-size:13px;font-weight:500;line-height:1.6;letter-spacing:0;text-decoration:none}
 #inventory-sidebar .nav-submenus a.active{font-weight:600}
+
+/* Mobile starts hidden in CSS, before deferred scripts can run. */
+@media(max-width:850px){#inventory-sidebar{display:none!important}.inventory-shell.inv-mobile-menu-open #inventory-sidebar:not([hidden]){display:flex!important}.inventory-shell{grid-template-columns:minmax(0,1fr)}}
+
+.inv-search-loading{position:fixed;inset:0;z-index:2147483000;display:grid;place-items:center;background:#f0f5f0e6;backdrop-filter:blur(3px);padding:18px;box-sizing:border-box}.inv-search-loading[hidden]{display:none!important}.inv-search-loading-card{width:min(300px,100%);text-align:center;background:white;border:1px solid #d7e2d8;border-radius:18px;padding:27px;box-sizing:border-box;box-shadow:0 15px 55px #244d3c20;color:#244d3c}.inv-search-loading-card strong{display:block;font:600 16px/1.5 Arial,sans-serif;letter-spacing:2px;margin-top:14px}.inv-search-loading-card p{font-size:13px;line-height:1.8;margin:9px 0 0}.inv-search-spinner{display:inline-block;width:34px;height:34px;border:3px solid #dce9df;border-top-color:#315c49;border-radius:50%;animation:inv-search-spin .8s linear infinite}@keyframes inv-search-spin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.inv-search-spinner{animation:none}}
