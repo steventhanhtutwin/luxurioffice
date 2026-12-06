@@ -1,0 +1,36 @@
+/* Compact movement header, metrics and filters. Table styling is untouched. */
+body .mh-page{position:relative;padding-top:28px}
+body .mh-page .mh-back{position:absolute;top:0;right:0;margin:0;font-size:12px;line-height:1.5}
+body .mh-page .mh-heading{gap:12px;margin:0 0 16px;min-width:0}
+body .mh-page .mh-icon{width:34px;height:34px;font-size:21px;border-radius:9px;flex:none;background:#fff;border-color:#dfe5df;color:#425e50}
+body .mh-page .mh-heading>div{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;min-width:0}
+body .mh-page .mh-heading h1{font-size:24px;font-weight:700;line-height:1.35;margin:0!important;letter-spacing:-.5px}
+body .mh-page .mh-heading p{display:none}
+body .mh-page .mh-product{font-size:11px;line-height:1.5;padding:4px 10px;max-width:100%;overflow-wrap:anywhere}
+body .mh-page .mh-export{padding:8px 12px;border-radius:8px;font-size:13px;flex:none}
+body .mh-page .mh-summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:1px solid #dfe5e1;border-radius:12px;background:#fff;overflow:hidden;margin:0 0 16px}
+body .mh-page .mh-summary>div{position:relative;padding:13px 56px 13px 17px;min-height:78px;border:0;border-radius:0;background:transparent;min-width:0}
+body .mh-page .mh-summary>div+div{border-left:1px solid #edf0ed}
+body .mh-page .mh-summary>div>span{font-size:11px;line-height:1.5;letter-spacing:.4px;margin:0 0 6px;color:#7d8d91}
+body .mh-page .mh-summary strong{font-size:24px;line-height:1.2;font-weight:650;white-space:nowrap}
+body .mh-page .mh-summary small{font-size:12px;font-weight:400;margin-left:3px}
+body .mh-page .mh-summary>div::after{content:'';position:absolute;right:17px;top:50%;transform:translateY(-50%);width:32px;height:32px;border:1px solid #edf0f4;border-radius:9px;background-color:#f7f9fb;background-position:center;background-repeat:no-repeat;background-size:18px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236b7d85' stroke-width='1.6'%3E%3Cpath d='m3 7 9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5'/%3E%3C/svg%3E")}
+body .mh-page .mh-summary>div:nth-child(2)::after{border-color:#d7f1e4;background-color:#f3fcf7;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23489578' stroke-width='1.6'%3E%3Cpath d='M18 6 6 18M6 6v12h12'/%3E%3C/svg%3E")}
+body .mh-page .mh-summary>div:nth-child(3)::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23798591' stroke-width='1.6'%3E%3Cpath d='M6 18 18 6M6 6h12v12'/%3E%3C/svg%3E")}
+body .mh-page .mh-summary>div:nth-child(4)::after{border-color:#f4e9bb;background-color:#fffcf2;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23c38c2b' stroke-width='1.6'%3E%3Cpath d='M3 10a9 9 0 1 1 1 7M3 3v7h7M12 7v5l4 2'/%3E%3C/svg%3E")}
+body .mh-page .mh-filters{display:flex;align-items:center;flex-wrap:wrap;gap:12px 18px;padding:13px 15px;border-radius:12px}
+body .mh-page .mh-filters nav{display:flex;gap:4px;flex-wrap:wrap;margin:0;padding:4px;background:#f4f6f4;border:1px solid #e8ece7;border-radius:9px;flex:0 1 auto}
+body .mh-page .mh-filters nav a{padding:7px 9px;border-radius:6px;font-size:12px;line-height:1.5;white-space:nowrap;background:transparent}
+body .mh-page .mh-filters nav a.active{background:#2e493b;color:#fff}
+body .mh-page .mh-filters form{flex:1 1 650px;display:grid;grid-template-columns:minmax(140px,1.25fr) minmax(160px,1.1fr) minmax(118px,.8fr) minmax(118px,.8fr) auto auto;gap:8px;align-items:center;margin:0;min-width:0}
+body .mh-page .mh-filters label>span{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+body .mh-page .mh-filters input,body .mh-page .mh-filters select{height:35px;padding:7px 9px;font-size:12px;line-height:1.4;border-radius:8px}
+body .mh-page .mh-filters button{margin:0;padding:8px 12px;min-height:35px;font-size:12px;border-radius:7px;width:auto}
+body .mh-page .mh-reset{font-size:12px;white-space:nowrap}
+body .mh-page .mh-help{margin:10px 2px 12px;font-size:11px;line-height:1.6}
+body .mh-page .mh-pagination{margin-top:12px;font-size:12px}
+@media(max-width:1100px){body .mh-page .mh-summary>div{padding-right:44px;padding-left:12px}body .mh-page .mh-summary>div::after{right:10px;width:27px;height:27px}body .mh-page .mh-summary strong{font-size:22px}body .mh-page .mh-summary>div>span{font-size:10px}}
+@media(max-width:800px){body .mh-page .mh-summary{grid-template-columns:repeat(2,minmax(0,1fr))}body .mh-page .mh-summary>div:nth-child(3){border-left:0;border-top:1px solid #edf0ed}body .mh-page .mh-summary>div:nth-child(4){border-top:1px solid #edf0ed}body .mh-page .mh-filters form{flex-basis:100%;grid-template-columns:1fr 1fr}body .mh-page .mh-filters nav{width:100%}body .mh-page .mh-heading{flex-wrap:wrap}body .mh-page .mh-heading>div{flex:1}body .mh-page .mh-heading h1{font-size:22px}body .mh-page .mh-export{margin-left:auto}}
+@media(max-width:480px){body .mh-page .mh-heading h1{font-size:20px}body .mh-page .mh-heading .mh-product{font-size:10px}body .mh-page .mh-filters{padding:10px}body .mh-page .mh-filters nav{gap:2px}body .mh-page .mh-filters nav a{font-size:11px;padding:6px}body .mh-page .mh-filters input,body .mh-page .mh-filters select{font-size:13px}body .mh-page .mh-summary strong{font-size:21px}body .mh-page .mh-summary>div{min-height:75px}body .mh-page .mh-heading .mh-export{font-size:12px}}
+
+body .mh-page .mh-filters:has(.mh-item-filter) form{grid-template-columns:minmax(180px,1.5fr) minmax(135px,1fr) minmax(150px,1fr) minmax(118px,.7fr) minmax(118px,.7fr) auto auto;flex-basis:100%}body .mh-item-link{display:block;font-size:11px;margin-top:4px;overflow-wrap:anywhere}body .mh-page .mh-filters .mh-item-filter select{max-width:100%}@media(max-width:1000px){body .mh-page .mh-filters:has(.mh-item-filter) form{grid-template-columns:repeat(2,minmax(0,1fr))}body .mh-page .mh-item-filter{grid-column:1/-1}}

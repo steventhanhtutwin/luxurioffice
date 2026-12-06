@@ -1,0 +1,7 @@
+/* The editable title inherits the existing heading typography exactly. */
+body .iid-modern .iid-header [data-item-name-editor]{font:inherit;color:inherit;letter-spacing:inherit;line-height:inherit;display:inline-block;min-width:4ch;min-height:1em;max-width:100%;cursor:text;border-bottom:1px solid transparent;outline:none;overflow-wrap:anywhere;white-space:pre-wrap}
+body .iid-modern .iid-header [data-item-name-editor]:hover{border-bottom-color:#cad5d0}
+body .iid-modern .iid-header [data-item-name-editor]:focus{border-bottom-color:#4e7d6d}
+body .iid-modern .iid-header [data-item-name-editor][aria-invalid=true]{border-bottom-color:#c74747}
+body .iid-modern [data-item-name-message]{display:block;color:#b33d3d;font-size:12px;margin-top:5px}
+body .iid-modern [data-item-name-message][hidden]{display:none}

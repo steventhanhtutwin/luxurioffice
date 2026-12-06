@@ -1317,3 +1317,33 @@ body.inventory-brand-theme .grx-card-status.confirmed{color:#009578;}
 body.inventory-brand-theme .grx-item-photos a{color:#425e4e;}
 body.inventory-brand-theme .grx-item-photos img{border:1px solid #d7e0dc;border-radius:5px;}
 body.inventory-brand-theme :is(.sc-primary,.wl-primary,.ii-primary){background:#315c49;border-color:#315c49;color:#fff;}body.inventory-brand-theme :is(.sc-primary,.wl-primary,.ii-primary):hover{background:#244837;border-color:#244837;}body.inventory-brand-theme .sc-tabs a.active{color:#315c49;border-color:#315c49;}body.inventory-brand-theme .sc-title h1{font-size:32px;}body.inventory-brand-theme .sc-card{background:#fff;}
+/* Shared Inventory table palette: no layout, typography or status-color changes. */
+body.inventory-table-theme{--iv-table-head:#e9f0e8;--iv-table-ink:#3d5c4a;--iv-table-line:#dbe5dc;--iv-table-hover:#f3f7f1;--iv-table-accent:#315c49}
+body.inventory-table-theme table{background:#fff!important;border-color:var(--iv-table-line)!important}
+body.inventory-table-theme table thead,body.inventory-table-theme table thead tr,body.inventory-table-theme table thead th{background:var(--iv-table-head)!important;border-color:var(--iv-table-line)!important;color:var(--iv-table-ink)!important}
+body.inventory-table-theme table tbody,body.inventory-table-theme table tbody tr,body.inventory-table-theme table tbody td{background:#fff!important;border-color:var(--iv-table-line)!important}
+body.inventory-table-theme table tbody tr:hover>td{background:var(--iv-table-hover)!important}
+body.inventory-table-theme table tfoot,body.inventory-table-theme table tfoot tr,body.inventory-table-theme table tfoot td{background:#f5f8f3!important;border-color:var(--iv-table-line)!important}
+body.inventory-table-theme :is(.ii-table-wrap,.mh-table-wrap,.fg-table-wrap,.oil-table-wrap,.sr-table-wrap,.sc-card,.sc-top,.sc-filters,.sc-footer,.wl-card,.posc-card,.pu-table-wrap){border-color:var(--iv-table-line)!important}
+body.inventory-table-theme :is(.sc-top,.sc-filters,.sc-card){background:#fff!important}
+body.inventory-table-theme .sc-table :is(th,td),body.inventory-table-theme .sc-footer{border-color:var(--iv-table-line)!important}
+body.inventory-table-theme .sc-footer{background:#f5f8f3!important;color:#718576!important}
+body.inventory-table-theme .sc-tabs a{color:#637c6d!important}
+body.inventory-table-theme .sc-tabs a.active{color:var(--iv-table-accent)!important;border-bottom-color:var(--iv-table-accent)!important}
+body.inventory-table-theme .sc-tabs a:first-child b{background:#e9f0e8!important;color:var(--iv-table-ink)!important}
+body.inventory-table-theme :is(.sc-help,.sc-table .sc-empty){color:#7c9081!important}
+body.inventory-table-theme :is(.sc-view,.sc-link,.sc-id,.sc-footer a){color:var(--iv-table-accent)!important}
+body.inventory-table-theme :is(.sc-search input,.sc-filters select,.sc-filters input){border-color:var(--iv-table-line)!important;background:#fff!important;color:#365844!important}
+body.inventory-table-theme .sc-search svg{color:#8ba391!important}
+body.inventory-table-theme :is(.sc-submit,.sc-primary){background:var(--iv-table-accent)!important;border-color:var(--iv-table-accent)!important;color:#fff!important}
+body.inventory-table-theme .mh-record{background:#fff!important}
+body.inventory-table-theme .mh-record summary{background:transparent!important}
+body.inventory-table-theme .mh-record:hover summary{background:var(--iv-table-hover)!important}
+body.inventory-table-theme :is(.ii-table,.fg-table,.sc-table,.mh-table,.wl-table) a:not([class*="badge"]){color:var(--iv-table-accent)}
+
+/* One selected/hover/focus palette for every Inventory sidebar entry. */
+body.inventory-table-theme .inventory-sidebar nav :is(a.active,a[aria-current="page"]){background:#e9f0e8!important;color:#244d3c!important;border-color:#d5e0d7!important;box-shadow:none!important}
+body.inventory-table-theme .inventory-sidebar nav :is(a.active,a[aria-current="page"])>span:not(.inventory-menu-icon),body.inventory-table-theme .inventory-sidebar nav :is(a.active,a[aria-current="page"]) .inventory-menu-icon,body.inventory-table-theme .inventory-sidebar nav :is(a.active,a[aria-current="page"]) .inventory-menu-icon svg{color:inherit!important}
+body.inventory-table-theme .inventory-sidebar nav a:hover,body.inventory-table-theme .inventory-sidebar .nav-group>summary:hover{background:#f2f6f0!important;color:#244d3c!important}
+body.inventory-table-theme .inventory-sidebar nav :is(a.active,a[aria-current="page"]):hover{background:#e9f0e8!important;color:#244d3c!important}
+body.inventory-table-theme .inventory-sidebar nav :is(a,summary):focus-visible{outline:2px solid #8aa594!important;outline-offset:2px}
